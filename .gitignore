@@ -1,0 +1,101 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.json
+*.pem
+*.key
+
+# 3D printing / CAD
+*.gcode
+*.bgcode
+*.gx
+*.ufp
+*.form
+*.photon
+*.ctb
+*.cbddlp
+*.lys
+*.pws
+*.pwmx
+*.pwmo
+*.pwms
+*.pmsq
+*.sl1
+*.sl1s
+*.zip.bak
+*.3mf.bak
+*.stl.bak
+*.obj.bak
+slicer-cache/
+.cura/
+PrusaSlicer.ini.bak
+OrcaSlicer.ini.bak
+
+# Keep source print files tracked
+!*.stl
+!*.3mf
+!*.step
+!*.stp
+!*.f3d
+!*.scad
+
+# ESP32 / Arduino / PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.lst
+*.sym
+*.lss
+*.d
+*.o
+*.a
+sdkconfig.old
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# Arduino IDE
+*.ino.cpp
+*.ino.globals.h
+
+# Node (shortcut helpers, docs tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs and temp
+*.log
+tmp/
+temp/
+.cache/
