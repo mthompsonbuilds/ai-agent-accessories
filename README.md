@@ -12,6 +12,8 @@ This project is a set of small 3D-printable objects that fill that gap. Print a 
 
 ## Accessory ideas
 
+**Current lead / top priority: Grok Bot Phone Dock.** A 3D-printed desk dock. Place your iPhone on it and a Shortcuts automation starts a two-way voice call with your personal Grok Bot. Full notes: [`docs/phone-dock.md`](docs/phone-dock.md).
+
 Ranked from easiest to hardest to build.
 
 1. **Tap Dock (Easy)** — NFC sticker inside a printed stand. Tapping a phone runs a shortcut that asks your AI something, such as a daily briefing or starting focus mode.
@@ -21,7 +23,7 @@ Ranked from easiest to hardest to build.
 5. **Desk Companion Face (Medium)** — Small screen with an animated face that reacts to your AI's state.
 6. **Approve Button (Hard)** — Physical button to approve AI actions. Hard because AI apps do not allow outside approvals yet.
 7. **Talk-to-me Puck (Hard)** — Mic/speaker puck that hands voice to your AI. See also item 8, Push-to-Talk Button, a wearable hold-to-talk version.
-8. **Push-to-Talk Button (Hard)** — *Future build, not started.* Press the button to talk, release it, and your AI answers out loud. It is not always listening like Siri. It uses an ESP32 with an I2S microphone, a small speaker, and a button in a printed shell, and it talks to a realtime voice API. It must be easy to reach and work one-handed without pulling out your phone. Open design question: battery or USB-C power. Full specs: [`docs/push-to-talk-button.md`](docs/push-to-talk-button.md).
+8. **Push-to-Talk Button (Hard)** — *Future build, not started. Follow-on wearable after the Phone Dock.* Press the button to talk, release it, and your AI answers out loud. It is not always listening like Siri. It uses an ESP32 with an I2S microphone, a small speaker, and a button in a printed shell, and it talks to a realtime voice API. It must be easy to reach and work one-handed without pulling out your phone. Open design question: battery or USB-C power. Full specs: [`docs/push-to-talk-button.md`](docs/push-to-talk-button.md).
 
    **Form factor design targets**
    - **Keychain fob**: hangs on keys, pressed with the thumb.
@@ -38,6 +40,8 @@ Ranked from easiest to hardest to build.
 More detail, rough parts lists, and how each one connects to an agent are in [`docs/ideas.md`](docs/ideas.md).
 
 ## Roadmap
+
+Current lead: **Grok Bot Phone Dock** ([`docs/phone-dock.md`](docs/phone-dock.md)).
 
 1. Start with **Tap Dock**.
 2. Then build **Status Light**.
@@ -57,7 +61,7 @@ Sales path, later:
 | [`prints/`](prints/) | STL/3MF print files, one subfolder per accessory. Starts with `prints/tap-dock/` and `prints/status-light/`. |
 | [`firmware/`](firmware/) | Code for boards. Starts with `firmware/status-light/`. |
 | [`shortcuts/`](shortcuts/) | Phone shortcut and NFC setup guides. |
-| [`docs/`](docs/) | Extra notes, including [`docs/ideas.md`](docs/ideas.md). |
+| [`docs/`](docs/) | Extra notes, including [`docs/ideas.md`](docs/ideas.md) and [`docs/phone-dock.md`](docs/phone-dock.md). |
 
 This repo is documentation and scaffolding for now. Firmware, print files, and shortcut exports will land in those folders as each accessory is built.
 
