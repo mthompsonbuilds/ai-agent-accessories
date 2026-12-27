@@ -12,7 +12,7 @@ This project is a set of small 3D-printable objects that fill that gap. Print a 
 
 ## Accessory ideas
 
-**Current lead / top priority: Grok Bot Phone Dock.** A 3D-printed desk dock. Place your iPhone on it and a Shortcuts automation starts a two-way voice call with your personal Grok Bot. Full notes: [`docs/phone-dock.md`](docs/phone-dock.md).
+**Current lead / top priority: Grok Bot Phone Dock.** A 3D-printed desk dock. Place your iPhone on it and a Shortcuts automation starts a two-way voice call with your personal Grok Bot. Full notes: [`docs/phone-dock.md`](docs/phone-dock.md). Build plan: [`docs/phone-dock-build-plan.md`](docs/phone-dock-build-plan.md).
 
 Ranked from easiest to hardest to build.
 
