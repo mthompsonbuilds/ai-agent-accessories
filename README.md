@@ -20,7 +20,20 @@ Ranked from easiest to hardest to build.
 4. **Status Keychain (Medium)** — Tiny Bluetooth/LED keychain that buzzes or lights for urgent AI alerts.
 5. **Desk Companion Face (Medium)** — Small screen with an animated face that reacts to your AI's state.
 6. **Approve Button (Hard)** — Physical button to approve AI actions. Hard because AI apps do not allow outside approvals yet.
-7. **Talk-to-me Puck (Hard)** — Mic/speaker puck that hands voice to your AI.
+7. **Talk-to-me Puck (Hard)** — Mic/speaker puck that hands voice to your AI. See also item 8, Push-to-Talk Button, a wearable hold-to-talk version.
+8. **Push-to-Talk Button (Hard)** — *Future build, not started.* Press the button to talk, release it, and your AI answers out loud. It is not always listening like Siri. It uses an ESP32 with an I2S microphone, a small speaker, and a button in a printed shell, and it talks to a realtime voice API. It must be easy to reach and work one-handed without pulling out your phone. Open design question: battery or USB-C power. Full specs: [`docs/push-to-talk-button.md`](docs/push-to-talk-button.md).
+
+   **Form factor design targets**
+   - **Keychain fob**: hangs on keys, pressed with the thumb.
+   - **Lanyard/necklace wearable**: hangs at chest height, mic faces up toward the mouth.
+   - **Shirt clip**: clips to a collar or pocket, mic faces up toward the mouth.
+
+   **Short parts/spec summary**
+   - Board: ESP32-S3 (for example Seeed XIAO ESP32S3 Sense, which has a built-in digital mic and battery charging). Easiest all-in-one option: M5Stack Atom Voice, 24 x 24 x 17 mm, with mic, speaker, button, and RGB LED.
+   - Audio: I2S MEMS mic (INMP441) and I2S amp (MAX98357A) with a small 8 ohm speaker. Voice API PCM at 16 or 24 kHz.
+   - Button: momentary tactile switch to a GPIO, debounced in software. Status LED (WS2812/SK6812).
+   - Power: small 3.7 V LiPo with charging, or USB-C only.
+   - Voice: xAI Speech to Speech (Grok Voice) realtime WebSocket API, compatible with the OpenAI Realtime API, $0.08 per minute of audio. The API key must stay on a small server or relay, or the device uses short-lived ephemeral tokens.
 
 More detail, rough parts lists, and how each one connects to an agent are in [`docs/ideas.md`](docs/ideas.md).
 
